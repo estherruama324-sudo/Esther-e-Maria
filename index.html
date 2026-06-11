@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosso Mundo - Esther & Maria</title>
+<style>
+    body {
+        margin:0;
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(to bottom, #1db954, #191414);
+        color: white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    h1 {
+        margin-top: 30px;
+        font-size: 2em;
+        letter-spacing: 2px;
+    }
+    .playlist {
+        margin-top: 10px;
+        font-size: 1.2em;
+        color: #1ed760;
+    }
+    .music {
+        margin: 20px 0;
+    }
+    audio {
+        width: 300px;
+    }
+    .counter {
+        font-size: 1em;
+        margin: 15px 0;
+        letter-spacing: 1px;
+    }
+    .carousel {
+        display: flex;
+        overflow-x: auto;
+        width: 90%;
+        scroll-snap-type: x mandatory;
+        gap: 10px;
+        padding-bottom: 20px;
+    }
+    .carousel img, .carousel video {
+        max-height: 300px;
+        border-radius: 15px;
+        scroll-snap-align: start;
+    }
+    .letter {
+        background: rgba(0,0,0,0.6);
+        padding: 20px;
+        margin: 20px;
+        border-radius: 15px;
+        text-align: left;
+        max-width: 800px;
+    }
+    footer {
+        margin: 30px 0;
+        font-size: 0.9em;
+        color: #bbb;
+    }
+</style>
+</head>
+<body>
+
+<h1>Esther & Maria</h1>
+<div class="playlist">Nosso Mundo ❤️</div>
+
+<div class="music">
+<audio autoplay loop>
+    <source src="https://open.spotify.com/track/SEU_LINK_DE_MUSICA_AQUI?si=abcd1234" type="audio/mpeg">
+    Seu navegador não suporta áudio.
+</audio>
+</div>
+
+<div class="counter">
+Namorando desde 25/05/2026 <br>
+Há <span id="days">0</span> dias, <span id="hours">0</span> horas e <span id="minutes">0</span> minutos juntos 💕
+</div>
+
+<div class="carousel">
+    <img src="1000117708.jpg" alt="Foto 1">
+    <img src="1000117700.jpg" alt="Foto 2">
+    <img src="1000117685.jpg" alt="Foto 3">
+    <img src="1000117680.jpg" alt="Foto 4">
+    <img src="1000117674.jpg" alt="Foto 5">
+    <img src="1000117722.png" alt="Foto 6">
+    <video controls>
+        <source src="1000117720.mp4" type="video/mp4">
+        Seu navegador não suporta vídeo.
+    </video>
+</div>
+
+<div class="letter">
+<p>Você chegou e, sem prometer nada, mudou tudo. Me mostrou que o amor verdadeiro não é feito de promessas, mas de presença. Cada olhar seu me ensina algo novo sobre o que é amar de verdade. Ter você por perto é viver com o coração em paz. Apesar das nossas diferenças e confusões, estamos crescendo juntas a cada dia, e esse amor só aumenta. Amor, eu amo os seus detalhes e sempre vou reforçar isso para você. Seu sorriso que me encanta, seu olhar que me prende, seu jeito de dormir como uma criança indefesa, sua fragilidade quando quer ser agradada, seu amor por livros, seu jeito de pular como uma criança quando está animada, sua carinha de cachorro abandonado, sua paixão por lírios, seus defeitos que, para mim, são qualidades, seu jeito inocente de viver a vida, sua intensidade quando quer algo, seus fetiches kkkkk... Tudo, tudo, tudo em você é simplesmente perfeito.</p>
+
+<p>Eu não espero que a gente tenha um final feliz, porque não quero que isso nunca acabe. Minha felicidade é ao seu lado. Agora estamos construindo a nossa história, sem promessas e sem os ruídos do passado. Quero estar com você no seu choro, na sua felicidade e na sua angústia. Vou estar com você em todos os seus piores momentos e, nos melhores, vou ser a primeira a te aplaudir pelas suas conquistas.</p>
+
+<p>Espero ser a sua casa, porque você já é a minha.<br>
+Te amo, princesa. Feliz Dia dos Namorados para nós.<br>
+Eu sempre falei que, quando passasse um Dia dos Namorados namorando, seria sinal de que eu estaria com a pessoa certa. E, sem dúvidas, você é a única pessoa que eu quero ver envelhecer. Quero conhecer suas dores, seus medos, te amar por completo e ser amada por completo.</p>
+
+<p>Para mim, toda vez que eu te olho, só consigo imaginar como você soa como três músicas que a gente escuta muito: "Incondicional", "Aqueles Olhos" e "O Mundo é Nosso" 💗</p>
+</div>
+
+<footer>Com amor, Maria ❤️</footer>
+
+<script>
+function updateCounter() {
+    const start = new Date("2026-05-25T00:00:00");
+    const now = new Date();
+    const diff = now - start;
+    const days = Math.floor(diff / (1000*60*60*24));
+    const hours = Math.floor((diff / (1000*60*60)) % 24);
+    const minutes = Math.floor((diff / (1000*60)) % 60);
+    document.getElementById("days").innerText = days;
+    document.getElementById("hours").innerText = hours;
+    document.getElementById("minutes").innerText = minutes;
+}
+setInterval(updateCounter, 60000);
+updateCounter();
+</script>
+
+</body>
+</html>
